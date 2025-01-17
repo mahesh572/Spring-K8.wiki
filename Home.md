@@ -1,1 +1,3 @@
-Welcome to the Spring-K8 wiki!
+# DB Tables
+
+Create Table if not exists Product()
